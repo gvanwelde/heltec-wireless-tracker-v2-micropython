@@ -1,0 +1,27 @@
+# Python / MicroPython artifacts
+__pycache__/
+*.pyc
+*.mpy
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor / OS files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# Build artifacts (keep the prebuilt firmware out of git; attach to Release)
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Temporary / debug scripts
+/tmp/
